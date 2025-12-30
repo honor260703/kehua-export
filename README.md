@@ -1,4 +1,4 @@
-# 可话动态导出工具 (KeHua Export Tool)
+# 可话动态导出工具
 
 一个用于将可话APP的导出数据转换为Markdown格式的工具，方便用户更好地阅读和管理自己的动态内容。
 
@@ -12,20 +12,27 @@
 
 ## 使用方法
 
-1. 将可话APP导出的zip文件放置到脚本同目录下
-2. 运行 `extract_dynamics.py` 脚本来解压文件
-3. 运行 `convert_to_md.py` 脚本来转换文本为Markdown格式
+### 方法一：直接运行exe文件（推荐）
 
-### 依赖
+下载并运行预编译的exe文件，无需安装Python环境：
 
-- Python 3.x
-- 无需额外安装库，使用Python标准库
+1. **`1、解压可话文件.exe`** - 用于解压可话导出的zip文件
+2. **`2、转换为MD格式.exe`** - 将文本内容转换为Markdown格式
 
-### 文件说明
+### 方法二：使用Python源码
 
-- `extract_dynamics.py`: 解压可话导出的zip文件
-- `convert_to_md.py`: 将文本内容转换为Markdown格式，并处理图片/视频引用
-- `README.md`: 项目说明文件
+1. 确保已安装Python 3.x
+2. 将可话APP导出的zip文件放置到脚本同目录下
+3. 运行 `extract_dynamics.py` 脚本来解压文件
+4. 运行 `convert_to_md.py` 脚本来转换文本为Markdown格式
+
+## 文件说明
+
+- `1、解压可话文件.exe` - 解压可话导出zip文件的可执行程序
+- `2、转换为MD格式.exe` - 转换文本为Markdown格式的可执行程序
+- `extract_dynamics.py` - 解压可话导出zip文件的Python源码
+- `convert_to_md.py` - 将文本内容转换为Markdown格式的Python源码
+- `README.md` - 项目说明文件
 
 ## 工作流程
 
@@ -37,8 +44,8 @@
 
 ## 注意事项
 
-- 确保zip文件位于脚本同目录下
-- 解压后的目录结构应保持原样，以确保脚本能正确找到相关文件
+- 确保zip文件位于exe或脚本同目录下
+- 解压后的目录结构应保持原样，以确保程序能正确找到相关文件
 - 源文件编码将自动识别（UTF-8或GBK）
 
 ## 许可证
